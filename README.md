@@ -174,8 +174,8 @@ Flecha is early software, used daily by its author. Next:
 
 ## Contributing
 
-Bug reports and patches are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md) for setup, how patches work, and the commit style.
+Bug reports and patches are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md) for setup, how patches work, and the commit style. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Report security problems privately, as [SECURITY.md](SECURITY.md) describes. Moving to a newer Chromium is covered in [docs/upgrading-chromium.md](docs/upgrading-chromium.md); changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-Flecha's own code is released under the [MIT license](LICENSE). Flecha is built on [Chromium](https://www.chromium.org/); Chromium and its third-party components keep their own BSD-style and other licenses, and those notices apply to the browser builds. Flecha is not affiliated with or endorsed by Google, Arc or The Browser Company.
+Flecha's own code is released under the [MIT license](LICENSE). Flecha is built on [Chromium](https://www.chromium.org/); Chromium and its third-party components keep their own BSD-style and other licenses, and those notices apply to the browser builds (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Flecha is not affiliated with or endorsed by Google, Arc or The Browser Company.
