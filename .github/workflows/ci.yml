@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    # The shell and the native host need no Chromium checkout, so this runs on a plain runner.
+    # Patches are not checked here: they only apply to a Chromium checkout (chromium/scripts/apply.sh).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          # The native host uses node:sqlite, which needs 22.5 or newer.
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - name: Bundle the shell and the native host
+        run: |
+          node chromium/shell/build.mjs
+          npm run host:build
