@@ -1,0 +1,66 @@
+name: Bug report
+description: Something in Flecha doesn't work or doesn't look right
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Security problems don't go here**: read SECURITY.md in the repository and report them privately.
+  - type: textarea
+    id: did
+    attributes:
+      label: What you did
+      description: The steps, as exactly as you can. For a crash, say what the page or action was.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: input
+    id: flecha-version
+    attributes:
+      label: Flecha version
+      description: From the name of the dmg you installed (Flecha-VERSION.dmg), or the commit if you built it yourself.
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: e.g. 15.1, Apple Silicon
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Sidebar, tabs or Spaces
+        - Command bar
+        - Peek, split view or Flechinha
+        - Boosts
+        - Developer tools (console badge, responsive view, local servers, environments)
+        - Coding agents (MCP) or native host
+        - Import (other browsers, Arc)
+        - Ad blocking
+        - Window frame, shortcuts or settings
+        - Chromium itself (pages, extensions, sign-in)
+        - Other
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recording
+      description: Helps a lot for anything visual. Say whether it is light or dark mode.
+    validations:
+      required: false
